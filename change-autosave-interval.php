@@ -92,6 +92,7 @@ function cmr_cwasi_fields_callback( $args ) {
     echo '<input id="cmr_cwasi_one" type="number" step="1" min="1" name="cmr_cwasi_settings[one]" value="' . esc_attr( $settings['one'] ) . '" aria-describedby="cmr_cwasi_help"' . disabled( $locked, true, false ) . ' />';
     echo '<p id="cmr_cwasi_help" class="description">' . esc_html__( 'Choose a positive whole number of seconds. Invalid values do not change the previous setting.', 'change-autosave-interval' ) . '</p>';
     if ( $locked ) {
+        /* translators: %s: Current effective autosave interval in seconds. */
         echo '<p class="description">' . esc_html( sprintf( __( 'This setting is controlled by wp-config.php or another plugin. Effective value: %s.', 'change-autosave-interval' ), (string) constant( 'AUTOSAVE_INTERVAL' ) ) ) . '</p>';
     }
 
