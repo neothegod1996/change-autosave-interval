@@ -3,13 +3,13 @@ Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
 Tags: autosave, auto-save, content, time
 Requires at least: 4.0
-Tested up to: 6.1.1
-Stable tag: 4.3
+Tested up to: 7.2
+Stable tag: 1.0.2
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin adds a new setting in the last position of Settings > General, this option will allow you to select the days that WordPress take to empty trash.
+This plugin adds a new setting in the last position of Settings > General, this option will allow you to select a positive autosave interval in seconds.
 
 == Description ==
 
@@ -21,7 +21,7 @@ The Plugin can be installed in two ways.
 
 = Manual instalation =
 
-1. Download and upload the plugin files to the /wp-content/plugins/change-autosave-time directory from the WordPress plugin repository.
+1. Download and upload the plugin files to the /wp-content/plugins/change-autosave-interval directory from the WordPress plugin repository.
 2. Activate the plugin through the ‘Plugins’ screen in WordPress admin.
 3. Go to Settings > General and scroll down to see the new option to configure it.
 
@@ -59,8 +59,15 @@ There is a validation that checks if the input is correct so nothing wrong happe
 
 == Changelog ==
 
+= 1.0.2 =
+* Maintenance candidate: validation, compatibility handling, accessibility, translations and release metadata.
+
+
 == Upgrade Notice ==
 
 == Features ==
 
 * Allows to select the time that WordPress take autosave your contents while editing.
+== Maintenance notes ==
+
+This version is a maintenance candidate pending validation before publication.

@@ -1,0 +1,17 @@
+msgid ""
+msgstr "Project-Id-Version: Change Autosave Interval 1.0.2\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid "Autosave interval (in seconds)"
+msgstr ""
+
+msgid "Change Autosave Interval"
+msgstr ""
+
+msgid "Choose a positive whole number of seconds. Invalid values do not change the previous setting."
+msgstr ""
+
+msgid "Enter a valid whole number. The previous setting has been kept."
+msgstr ""
+
+msgid "This setting is controlled by wp-config.php or another plugin. Effective value: %s."
+msgstr ""
